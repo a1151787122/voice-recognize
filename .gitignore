@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+logs/
+*.log
+.idea/
+.vscode/
+config.json
+*.tmp
