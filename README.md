@@ -1,3 +1,7 @@
+## 跨平台打包说明
+
+本项目使用 Python 编写，已打包为 Windows 的 EXE 可执行文件。如果你使用 macOS 或 Linux，可以让 Claude Code 或 Codex 将其打包为对应操作系统的可执行文件。建议在提示词中注明“**不要更改功能性代码**”，因为我认为项目的功能已经很完善了。
+
 # SnapCapture · Windows DeepSeek 语音转文字
 
 按住热键说话，松开后自动调用 **DeepSeek 语音识别 API**（`POST /v1/tools/asr`），把转写文本输入到当前焦点窗口的光标处。
